@@ -46,9 +46,6 @@ This 2:28 supplementary video walks through the offline/online principles, syste
 
 This work was supported by the National Natural Science Foundation of China (No. 62405030) and the Natural Science Foundation of Jilin Province (No. YDZJ202401634ZYTS).
 
-https://github.com/user-attachments/assets/6fca10e7-bcfa-41f9-97c0-5dbc3db626af
-
-
 
 https://github.com/user-attachments/assets/6025a935-cc61-400f-a379-a3f46af3584f
 
